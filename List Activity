@@ -1,0 +1,73 @@
+# Create a List
+fruits = ["apple", "banana", "cherry"]
+print(fruits)
+
+# Access Items
+fruits = ["apple", "banana", "cherry"]
+
+print(fruits[0])
+
+print(fruits[-1])
+
+# List Length
+colors = ["red", "blue", "green", "yellow"]
+
+print(len(colors))
+
+# Change Item
+fruits = ["apple", "banana", "cherry"]
+
+fruits[1] = "orange"
+print(fruits)
+
+
+# Add Items
+fruits = ["apple", "banana"]
+
+fruits.append("mango")
+
+fruits.insert(1, "grape")
+
+print(fruits)
+
+# Remove Items
+fruits = ["apple", "banana", "cherry"]
+
+fruits.remove("banana")
+
+fruits.pop()
+
+print(fruits)
+
+# For Loop
+animals = ["dog", "cat", "bird"]
+
+for animal in animals:
+    print(animal)
+    
+# With Index
+numbers = [10, 20, 30]
+
+for i in range(len(numbers)):
+    print(i, ":", numbers[i])
+    
+# Check if Item Exists
+fruits = ["apple", "banana", "cherry"]
+
+if "banana" in fruits:
+    print("banana is in the list")
+    
+# Sorting
+numbers = [5, 2, 9, 1]
+
+numbers.sort()
+print(numbers)
+
+numbers.sort(reverse=True)
+print(numbers)
+
+# Copy List
+list1 = ["a", "b", "c"]
+
+list2 = list1.copy()
+print(list2)
